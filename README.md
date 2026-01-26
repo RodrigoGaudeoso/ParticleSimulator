@@ -1,6 +1,6 @@
 # Particle Simulator
 
-![Particle Simulator Demo](ParticleSimGif.gif)
+[Particle Simulator Demo](ParticleSimGif.gif)
 
 A C++ sandbox-style **particle simulation** built with **raylib**, where different materials (such as sand and water) interact using simple physics rules.  
 The simulation is rendered in real time and allows you to paint, erase, and switch particle types interactively.
@@ -10,7 +10,7 @@ This project was built to explore:
 - basic collision
 - real-time rendering
 - input handling
-- 
+
 ---
 
 ## Features
